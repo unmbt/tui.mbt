@@ -1,14 +1,14 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui/editor"
+package "unmbt/tui/editor"
 
 import {
   "mizchi/signals/ui",
-  "mizchi/syntree",
-  "mizchi/tui/completion",
-  "mizchi/tui/components",
-  "mizchi/tui/events",
-  "mizchi/tui/vnode",
   "moonbitlang/core/debug",
+  "unmbt/syntree",
+  "unmbt/tui/completion",
+  "unmbt/tui/components",
+  "unmbt/tui/events",
+  "unmbt/tui/vnode",
 }
 
 // Values

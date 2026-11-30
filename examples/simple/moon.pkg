@@ -1,6 +1,6 @@
 import {
-  "mizchi/tui",
-  "mizchi/tui/vnode",
+  "unmbt/tui",
+  "unmbt/tui/vnode",
   "mizchi/signals",
 }
 

@@ -1,4 +1,6 @@
-# mizchi/tui
+# unmbt/tui (temporary dev fork of `mizchi/tui`)
+
+> **Temporary Compatibility Fork**: This package is a temporary MoonBit v1.0 development release of [`mizchi/tui`](https://github.com/mizchi/tui.mbt) while upstream [PR #14](https://github.com/mizchi/tui.mbt/pull/14) is pending. It will be deprecated once upstream releases MoonBit v1.0 support.
 
 Terminal UI library for MoonBit with virtual DOM-based rendering.
 
@@ -17,14 +19,14 @@ Supported targets: `js`, `native`
 ## Installation
 
 ```
-moon add mizchi/tui
+moon add unmbt/tui@0.10.2-dev.2
 ```
 
 Or add it to your `moon.mod` directly:
 
 ```
 import {
-  "mizchi/tui@0.10.2",
+  "unmbt/tui@0.10.2-dev.2",
 }
 ```
 

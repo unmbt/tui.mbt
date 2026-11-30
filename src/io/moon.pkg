@@ -1,8 +1,8 @@
 import {
-  "mizchi/tui/core",
-  "mizchi/tui/events",
-  "mizchi/tui/input",
-  "mizchi/tui/render",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
+  "unmbt/tui/input",
+  "unmbt/tui/render",
   "moonbitlang/core/async",
   "moonbitlang/core/async/js_async",
   "moonbitlang/core/async/stdio",

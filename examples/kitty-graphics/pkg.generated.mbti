@@ -2,8 +2,8 @@
 package "example-kitty-graphics"
 
 import {
-  "mizchi/tui/image",
   "moonbitlang/core/debug",
+  "unmbt/tui/image",
 }
 
 // Values

@@ -1,7 +1,7 @@
 import {
-  "mizchi/tui",
-  "mizchi/tui/vnode",
-  "mizchi/tui/render",
+  "unmbt/tui",
+  "unmbt/tui/vnode",
+  "unmbt/tui/render",
   "mizchi/signals",
 }
 

@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui/vnode"
+package "unmbt/tui/vnode"
 
 import {
   "mizchi/crater-core",
@@ -8,10 +8,10 @@ import {
   "mizchi/layout/types",
   "mizchi/signals",
   "mizchi/signals/ui",
-  "mizchi/tui/core",
-  "mizchi/tui/events",
-  "mizchi/tui/render",
   "moonbitlang/core/debug",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
+  "unmbt/tui/render",
 }
 
 // Values

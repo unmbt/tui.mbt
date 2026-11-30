@@ -1,8 +1,8 @@
 import {
-  "mizchi/tui",
-  "mizchi/tui/components",
-  "mizchi/tui/vnode",
-  "mizchi/tui/io",
+  "unmbt/tui",
+  "unmbt/tui/components",
+  "unmbt/tui/vnode",
+  "unmbt/tui/io",
   "mizchi/signals",
 }
 

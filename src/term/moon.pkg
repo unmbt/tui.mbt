@@ -1,6 +1,6 @@
 import {
-  "mizchi/tui/io",
-  "mizchi/tui/events",
+  "unmbt/tui/io",
+  "unmbt/tui/events",
 }
 
 supported_targets = "js+native"

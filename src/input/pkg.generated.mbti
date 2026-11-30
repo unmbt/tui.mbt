@@ -1,9 +1,9 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui/input"
+package "unmbt/tui/input"
 
 import {
-  "mizchi/tui/events",
   "moonbitlang/core/debug",
+  "unmbt/tui/events",
 }
 
 // Values

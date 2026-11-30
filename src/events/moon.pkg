@@ -1,4 +1,4 @@
 import {
-  "mizchi/tui/core",
+  "unmbt/tui/core",
   "mizchi/crater-core" @ccore,
 }

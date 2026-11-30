@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui/io"
+package "unmbt/tui/io"
 
 import {
   "moonbitlang/core/async/js_async",

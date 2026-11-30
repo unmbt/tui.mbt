@@ -1,8 +1,8 @@
 import {
-  "mizchi/tui/core",
-  "mizchi/tui/vnode",
-  "mizchi/tui/headless",
-  "mizchi/tui/logics",
+  "unmbt/tui/core",
+  "unmbt/tui/vnode",
+  "unmbt/tui/headless",
+  "unmbt/tui/logics",
 }
 
 supported_targets = "js+native"
