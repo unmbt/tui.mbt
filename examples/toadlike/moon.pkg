@@ -1,10 +1,10 @@
 import {
-  "mizchi/tui",
-  "mizchi/tui/vnode",
-  "mizchi/tui/components" @ui,
-  "mizchi/tui/logics",
-  "mizchi/tui/headless",
-  "mizchi/tui/render",
+  "unmbt/tui",
+  "unmbt/tui/vnode",
+  "unmbt/tui/components" @ui,
+  "unmbt/tui/logics",
+  "unmbt/tui/headless",
+  "unmbt/tui/render",
   "mizchi/signals",
 }
 

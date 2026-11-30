@@ -3,7 +3,7 @@ name = "example-form"
 version = "0.0.0"
 
 import {
-  "mizchi/tui@0.10.2",
+  "unmbt/tui@0.10.2-dev.1",
   "mizchi/signals@0.6.6",
 }
 

@@ -1,8 +1,8 @@
 import {
-  "mizchi/tui/render",
-  "mizchi/tui/core",
-  "mizchi/tui/events",
-  "mizchi/tui/vnode",
+  "unmbt/tui/render",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
+  "unmbt/tui/vnode",
 }
 
 import {

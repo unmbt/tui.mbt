@@ -1,11 +1,11 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui/render"
+package "unmbt/tui/render"
 
 import {
   "mizchi/crater-core",
   "mizchi/crater-core/node",
-  "mizchi/tui/core",
-  "mizchi/tui/events",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
 }
 
 // Values

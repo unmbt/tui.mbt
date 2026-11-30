@@ -1,10 +1,10 @@
 import {
-  "mizchi/tui/core",
-  "mizchi/tui/render",
-  "mizchi/tui/vnode",
-  "mizchi/tui/headless",
-  "mizchi/tui/components",
-  "mizchi/tui/testing",
+  "unmbt/tui/core",
+  "unmbt/tui/render",
+  "unmbt/tui/vnode",
+  "unmbt/tui/headless",
+  "unmbt/tui/components",
+  "unmbt/tui/testing",
 }
 
 supported_targets = "js+native"

@@ -1,13 +1,13 @@
 import {
-  "mizchi/tui/ansi",
+  "unmbt/tui/ansi",
   "mizchi/css/values",
   "mizchi/crater-core/node",
   "mizchi/crater-core" @ccore,
   "mizchi/crater-layout" @lengine,
   "mizchi/crater-layout/tree" @ltree,
   "mizchi/signals",
-  "mizchi/tui/core",
-  "mizchi/tui/events",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
 }
 
 import {

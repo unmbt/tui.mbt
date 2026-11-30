@@ -1,15 +1,15 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "mizchi/tui"
+package "unmbt/tui"
 
 import {
   "mizchi/signals",
   "mizchi/signals/ui",
-  "mizchi/tui/core",
-  "mizchi/tui/events",
-  "mizchi/tui/headless",
-  "mizchi/tui/io",
-  "mizchi/tui/render",
-  "mizchi/tui/vnode",
+  "unmbt/tui/core",
+  "unmbt/tui/events",
+  "unmbt/tui/headless",
+  "unmbt/tui/io",
+  "unmbt/tui/render",
+  "unmbt/tui/vnode",
 }
 
 // Values

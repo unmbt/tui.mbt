@@ -1,9 +1,9 @@
 import {
-  "mizchi/tui/vnode",
-  "mizchi/tui/core",
-  "mizchi/tui/testing",
-  "mizchi/tui/io",
-  "mizchi/tui/events",
+  "unmbt/tui/vnode",
+  "unmbt/tui/core",
+  "unmbt/tui/testing",
+  "unmbt/tui/io",
+  "unmbt/tui/events",
   "moonbitlang/core/string",
 }
 
